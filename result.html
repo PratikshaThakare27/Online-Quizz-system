@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Your Result</h2>
+    <h3 id="score"></h3>
+</div>
+<button onclick="goCert()">Get Certificate</button>
+<script>
+function goCert() {
+    window.location.href = "certificate.html";
+}
+</script>
+<script>
+document.getElementById("score").innerText =
+"Your Score: " + localStorage.getItem("score");
+</script>
+
+</body>
+</html>
